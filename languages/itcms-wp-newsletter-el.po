@@ -1,0 +1,663 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ITCMS WP Newsletter\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d days"
+msgstr "%d ημέρες"
+
+msgid "0 = never delete. The history of consent is always kept."
+msgstr "0 = δεν σβήνονται ποτέ. Το ιστορικό συγκατάθεσης μένει πάντα."
+
+msgid "0 = never. Suggested: 30."
+msgstr "0 = ποτέ. Πρόταση: 30."
+
+msgid "0 = no end date."
+msgstr "0 = χωρίς λήξη."
+
+msgid "1. What is ready"
+msgstr "1. Τι είναι έτοιμο"
+
+msgid "2 = as soon as the visitor opens a second page. 0 = only by time."
+msgstr "2 = μόλις ο επισκέπτης ανοίξει δεύτερη σελίδα. 0 = μόνο με τον χρόνο."
+
+msgid "2. Put the form on the site"
+msgstr "2. Βάλτε τη φόρμα στο site"
+
+msgid "3. See the emails"
+msgstr "3. Δείτε τα email"
+
+msgid "4. After every change"
+msgstr "4. Μετά από κάθε αλλαγή"
+
+msgid "A confirmation email has already been sent. Please check your inbox and spam folder."
+msgstr "Ένα email επιβεβαίωσης έχει ήδη σταλεί. Παρακαλώ ελέγξτε τα εισερχόμενα και τον φάκελο spam."
+
+msgid "A message was sent to this address a short time ago. Try again later."
+msgstr "Στάλθηκε μήνυμα σε αυτή τη διεύθυνση πριν από λίγο. Δοκιμάστε αργότερα."
+
+msgid "Active"
+msgstr "Ενεργοί"
+
+msgid "Add your email..."
+msgstr "Εισάγετε το email σας"
+
+msgid "All"
+msgstr "Όλοι"
+
+msgid "Amount"
+msgstr "Ποσό"
+
+msgid "An error occurred. Please try again."
+msgstr "Παρουσιάστηκε σφάλμα. Παρακαλώ δοκιμάστε ξανά."
+
+msgid "Apply"
+msgstr "Εφαρμογή"
+
+msgid "Asked to subscribe"
+msgstr "Ζήτησε εγγραφή"
+
+msgid "At checkout, enter this email address first and then the code."
+msgstr "Στο ταμείο συμπληρώνεται πρώτα αυτό το email και μετά ο κωδικός."
+
+msgid "Bulk actions"
+msgstr "Μαζικές ενέργειες"
+
+msgid "CSV separator that Excel expects in this language: ,"
+msgstr "Διαχωριστικό CSV που περιμένει το Excel σε αυτή τη γλώσσα: ;"
+
+msgid "Change"
+msgstr "Αλλαγή"
+
+msgid "Changed: %d"
+msgstr "Άλλαξαν: %d"
+
+msgid "Check your email: if the address is not already subscribed, we have sent you a confirmation link. Look in the spam folder too."
+msgstr "Αν η διεύθυνση δεν είναι ήδη εγγεγραμμένη, στάλθηκε email με σύνδεσμο επιβεβαίωσης. Μπορεί να βρίσκεται και στα ανεπιθύμητα."
+
+msgid "Checkbox at checkout (optional)"
+msgstr "Επιλογή στο ταμείο (προαιρετικό)"
+
+msgid "Checkout checkbox text"
+msgstr "Κείμενο checkbox checkout"
+
+msgid "Choose Cloudflare only if the site uses it, so that the real visitor address is counted."
+msgstr "Επιλέξτε Cloudflare μόνο αν το χρησιμοποιεί το site, ώστε να μετράει η πραγματική διεύθυνση του επισκέπτη."
+
+msgid "Clean now"
+msgstr "Καθαρισμός τώρα"
+
+msgid "Close"
+msgstr "Κλείσιμο"
+
+msgid "Colour of buttons and links"
+msgstr "Χρώμα κουμπιών και συνδέσμων"
+
+msgid "Compact form, for the footer"
+msgstr "Μικρή φόρμα, για το footer"
+
+msgid "Confirm Subscription"
+msgstr "Επιβεβαίωση Εγγραφής"
+
+msgid "Confirm Your Subscription"
+msgstr "Επιβεβαιώστε την Εγγραφή σας"
+
+msgid "Confirmation Email Subject"
+msgstr "Θέμα Email Επιβεβαίωσης"
+
+msgid "Confirmation Email Template"
+msgstr "Πρότυπο Email Επιβεβαίωσης"
+
+msgid "Confirmation Link Expiry (hours)"
+msgstr "Λήξη Συνδέσμου Επιβεβαίωσης (ώρες)"
+
+msgid "Confirmation email sent"
+msgstr "Το email επιβεβαίωσης στάλθηκε"
+
+msgid "Confirmation email sent again"
+msgstr "Στάλθηκε ξανά το email επιβεβαίωσης"
+
+msgid "Confirmation emails per hour, whole site"
+msgstr "Email επιβεβαίωσης ανά ώρα, σε όλο το site"
+
+msgid "Confirmation pending"
+msgstr "Εκκρεμεί επιβεβαίωση"
+
+msgid "Confirmed"
+msgstr "Επιβεβαίωση"
+
+msgid "Consent Text"
+msgstr "Κείμενο Συγκατάθεσης"
+
+msgid "Consent history"
+msgstr "Ιστορικό συγκατάθεσης"
+
+msgid "Coupon"
+msgstr "Κουπόνι"
+
+msgid "Coupons are disabled in the WooCommerce settings."
+msgstr "Τα κουπόνια είναι απενεργοποιημένα στις ρυθμίσεις του WooCommerce."
+
+msgid "Coupons are on but the welcome email is off, so nobody receives a code."
+msgstr "Τα κουπόνια είναι ενεργά αλλά το email καλωσορίσματος είναι κλειστό, οπότε κανείς δεν λαμβάνει κωδικό."
+
+msgid "Date"
+msgstr "Ημερομηνία"
+
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgid "Delete technical events older than"
+msgstr "Διαγραφή τεχνικών συμβάντων παλαιότερων από"
+
+msgid "Delete this subscriber?"
+msgstr "Διαγραφή αυτού του συνδρομητή;"
+
+msgid "Delete unconfirmed requests after (days)"
+msgstr "Διαγραφή ανεπιβεβαίωτων αιτημάτων μετά από (ημέρες)"
+
+#, php-format
+msgid "Deleted: %d"
+msgstr "Διαγράφηκαν: %d"
+
+msgid "Discount type"
+msgstr "Είδος έκπτωσης"
+
+msgid "Double opt-in is off: anybody can subscribe the address of somebody else."
+msgstr "Η επιβεβαίωση με email είναι κλειστή: ο καθένας μπορεί να γράψει τη διεύθυνση κάποιου άλλου."
+
+msgid "Double opt-in is on"
+msgstr "Η επιβεβαίωση με email είναι ενεργή"
+
+msgid "Email Subject"
+msgstr "Θέμα email"
+
+msgid "Email or IP"
+msgstr "Email ή IP"
+
+msgid "Empty: no minimum."
+msgstr "Κενό: χωρίς ελάχιστο."
+
+msgid "Empty: the site name."
+msgstr "Κενό: το όνομα του site."
+
+msgid "Enable Double Opt-in"
+msgstr "Ενεργοποίηση Double Opt-in"
+
+msgid "Enter your email and we will send you a button to unsubscribe. No account or password needed."
+msgstr "Γράψτε το email σας και θα σας στείλουμε ένα κουμπί διαγραφής. Δεν χρειάζεται λογαριασμός ή κωδικός."
+
+msgid "Event"
+msgstr "Γεγονός"
+
+msgid "Events: %1$s. Page %2$d of %3$d."
+msgstr "Συμβάντα: %1$s. Σελίδα %2$d από %3$d."
+
+msgid "Export CSV"
+msgstr "Εξαγωγή CSV"
+
+msgid "Export Selected"
+msgstr "Εξαγωγή Επιλεγμένων"
+
+msgid "Export active subscribers (CSV)"
+msgstr "Εξαγωγή ενεργών εγγεγραμμένων (CSV)"
+
+msgid "Export all (CSV)"
+msgstr "Εξαγωγή όλων (CSV)"
+
+msgid "Export the log (CSV)"
+msgstr "Εξαγωγή ιστορικού (CSV)"
+
+msgid "Failed to send email"
+msgstr "Αποτυχία αποστολής email"
+
+msgid "First order only"
+msgstr "Μόνο για την πρώτη παραγγελία"
+
+msgid "Fixed amount"
+msgstr "Σταθερό ποσό"
+
+msgid "For example the terms of the coupon. The texts of the form accept {coupon_amount} {coupon_minimum} {coupon_days}."
+msgstr "Για παράδειγμα οι όροι του κουπονιού. Τα κείμενα της φόρμας δέχονται {coupon_amount} {coupon_minimum} {coupon_days}."
+
+msgid "Form"
+msgstr "Φόρμα"
+
+msgid "Form with title, for a page"
+msgstr "Φόρμα με τίτλο, για σελίδα"
+
+msgid "General Options"
+msgstr "Γενικές επιλογές"
+
+msgid "Get a new unsubscribe link"
+msgstr "Ζητήστε νέο σύνδεσμο διαγραφής"
+
+msgid "Give a personal coupon to each new subscriber"
+msgstr "Προσωπικό κουπόνι σε κάθε νέο συνδρομητή"
+
+msgid "Helper"
+msgstr "Βοηθός"
+
+msgid "Hint inside the email field"
+msgstr "Υπόδειξη μέσα στο πεδίο email"
+
+msgid "I agree to receive the newsletter. I can unsubscribe at any time."
+msgstr "Συμφωνώ να λαμβάνω το newsletter. Μπορώ να διαγραφώ όποτε θέλω."
+
+msgid "If the site uses a page cache or Cloudflare, purge it so that visitors see the new form."
+msgstr "Αν το site έχει cache σελίδων ή Cloudflare, καθαρίστε την, για να βλέπουν οι επισκέπτες τη νέα φόρμα."
+
+msgid "If this address is subscribed, we have sent you an email with the unsubscribe button. Look in the spam folder too."
+msgstr "Αν η διεύθυνση είναι εγγεγραμμένη, στάλθηκε email με το κουμπί διαγραφής. Μπορεί να βρίσκεται και στα ανεπιθύμητα."
+
+msgid "If you did not ask for this, ignore this message and nothing changes."
+msgstr "Αν δεν το ζητήσατε εσείς, αγνοήστε αυτό το μήνυμα και δεν αλλάζει τίποτα."
+
+#, php-format
+msgid "If you did not request this, please ignore this email. The link expires in %d hours."
+msgstr "Αν δεν το ζητήσατε εσείς, αγνοήστε αυτό το email. Ο σύνδεσμος λήγει σε %d ώρες."
+
+msgid "It must contain {confirmation_button} or {confirmation_link}."
+msgstr "Πρέπει να περιέχει {confirmation_button} ή {confirmation_link}."
+
+msgid "Keep technical events of the log for (days)"
+msgstr "Διατήρηση τεχνικών συμβάντων στο ιστορικό (ημέρες)"
+
+msgid "Kept as proof of consent."
+msgstr "Κρατιέται ως απόδειξη συγκατάθεσης."
+
+msgid "Leave empty for the default text."
+msgstr "Αφήστε το κενό για το προεπιλεγμένο κείμενο."
+
+msgid "Left the newsletter"
+msgstr "Διαγράφηκε"
+
+msgid "Limit of the whole site reached"
+msgstr "Συμπληρώθηκε το όριο όλου του site"
+
+msgid "Links are allowed, for example to the privacy policy. This text is stored as proof of consent."
+msgstr "Επιτρέπονται σύνδεσμοι, π.χ. προς την πολιτική απορρήτου. Το κείμενο αποθηκεύεται ως απόδειξη συγκατάθεσης."
+
+msgid "Links of the emails (Settings > Permalinks). The plugin never changes the .htaccess file."
+msgstr "Σύνδεσμοι των email (Ρυθμίσεις > Μόνιμοι σύνδεσμοι). Το plugin δεν αλλάζει ποτέ το .htaccess."
+
+msgid "Log"
+msgstr "Ιστορικό"
+
+msgid "Log in"
+msgstr "Σύνδεση"
+
+msgid "Log maintenance"
+msgstr "Συντήρηση ιστορικού"
+
+msgid "Mark as spam complaint"
+msgstr "Σήμανση ως αναφορά ανεπιθύμητου"
+
+msgid "Mark as undeliverable"
+msgstr "Σήμανση ως μη παραδοτέο"
+
+msgid "Minimum order"
+msgstr "Ελάχιστη παραγγελία"
+
+msgid "Needed for coupons."
+msgstr "Απαραίτητο για τα κουπόνια."
+
+msgid "Never on cart, checkout and account pages, nor to active subscribers."
+msgstr "Ποτέ σε καλάθι, ταμείο και λογαριασμό, ούτε σε αναγνωρισμένους ενεργούς συνδρομητές."
+
+msgid "Newer"
+msgstr "Νεότερα"
+
+msgid "Newsletter"
+msgstr "Newsletter"
+
+msgid "Newsletter Subscription"
+msgstr "Εγγραφή Newsletter"
+
+msgid "No subscribers found."
+msgstr "Δεν βρέθηκαν συνδρομητές."
+
+msgid "Not for products on sale"
+msgstr "Όχι σε προϊόντα με έκπτωση"
+
+msgid "Not set"
+msgstr "Δεν ορίστηκε"
+
+msgid "Not subscribed"
+msgstr "Δεν είστε εγγεγραμμένοι"
+
+msgid "Nothing / other"
+msgstr "Τίποτα / άλλο"
+
+msgid "Nothing here yet."
+msgstr "Δεν υπάρχει κάτι ακόμα."
+
+msgid "Older"
+msgstr "Παλαιότερα"
+
+msgid "One code per address, usable once and only with that email. It is sent in the welcome email."
+msgstr "Ένας κωδικός ανά διεύθυνση, για μία χρήση και μόνο με αυτό το email. Στέλνεται στο email καλωσορίσματος."
+
+msgid "One last step: press the button to complete your subscription."
+msgstr "Ένα τελευταίο βήμα: το κουμπί ολοκληρώνει την εγγραφή."
+
+msgid "Open after (seconds)"
+msgstr "Άνοιγμα μετά από (δευτερόλεπτα)"
+
+msgid "Or on page number"
+msgstr "Ή στη σελίδα νούμερο"
+
+msgid "Panel for logged-in users. WooCommerce also shows it in My Account."
+msgstr "Πάνελ για συνδεδεμένους χρήστες. Υπάρχει και στο «Ο λογαριασμός μου» του WooCommerce."
+
+msgid "Paste one of these in a page, a widget or the footer:"
+msgstr "Επικολλήστε ένα από αυτά σε σελίδα, widget ή footer:"
+
+msgid "Pending"
+msgstr "Εκκρεμεί"
+
+msgid "Percentage"
+msgstr "Ποσοστό"
+
+msgid "Personal coupon (optional)"
+msgstr "Προσωπικό κουπόνι (προαιρετικό)"
+
+msgid "Please check your email to confirm your subscription."
+msgstr "Παρακαλώ ελέγξτε το email σας για να επιβεβαιώσετε την εγγραφή σας."
+
+msgid "Please click the button below to confirm your subscription:"
+msgstr "Παρακαλώ πατήστε το κουμπί παρακάτω για να επιβεβαιώσετε την εγγραφή σας:"
+
+msgid "Please confirm your subscription"
+msgstr "Παρακαλώ επιβεβαιώστε την εγγραφή σας"
+
+msgid "Please enter a valid email."
+msgstr "Παρακαλώ εισάγετε ένα έγκυρο email."
+
+msgid "Please log in to manage your newsletter subscription."
+msgstr "Παρακαλώ συνδεθείτε για να διαχειριστείτε την εγγραφή σας στο newsletter."
+
+msgid "Please tick the box to agree."
+msgstr "Παρακαλώ τσεκάρετε το πεδίο για να συμφωνήσετε."
+
+msgid "Press the button and you will not receive our newsletter again."
+msgstr "Πατήστε το κουμπί και δεν θα λαμβάνετε πλέον το newsletter μας."
+
+msgid "Press the button to stop receiving our newsletter."
+msgstr "Πατήστε το κουμπί για να μη λαμβάνετε πια το newsletter μας."
+
+msgid "Products on sale do not count for the minimum order."
+msgstr "Τα προϊόντα σε προσφορά δεν μετρούν στην ελάχιστη παραγγελία."
+
+msgid "Protection"
+msgstr "Προστασία"
+
+msgid "Protects the reputation of your mail server."
+msgstr "Προστατεύει τη φήμη του mail server σας."
+
+msgid "Ready"
+msgstr "Έτοιμο"
+
+msgid "Reply-To email"
+msgstr "Email για απαντήσεις (Reply-To)"
+
+msgid "Requests per visitor per hour"
+msgstr "Αιτήματα ανά επισκέπτη ανά ώρα"
+
+msgid "Requests, confirmations and withdrawals are proof of consent: they stay until the subscriber is deleted."
+msgstr "Τα αιτήματα, οι επιβεβαιώσεις και οι διαγραφές είναι απόδειξη συγκατάθεσης: μένουν μέχρι να διαγραφεί ο συνδρομητής."
+
+msgid "Require email confirmation before subscription is active (recommended for GDPR compliance)"
+msgstr "Απαίτηση επιβεβαίωσης email πριν την ενεργοποίηση εγγραφής (συνιστάται για συμμόρφωση GDPR)"
+
+msgid "Resend"
+msgstr "Επαναποστολή"
+
+msgid "Resend Confirmation Email"
+msgstr "Επαναποστολή Email Επιβεβαίωσης"
+
+msgid "Return to Homepage"
+msgstr "Επιστροφή στην Αρχική"
+
+msgid "Search"
+msgstr "Αναζήτηση"
+
+msgid "Search by email..."
+msgstr "Αναζήτηση με email..."
+
+msgid "Send a welcome email after confirmation"
+msgstr "Αποστολή email καλωσορίσματος μετά την επιβεβαίωση"
+
+msgid "Send me test emails"
+msgstr "Στείλε μου δοκιμαστικά email"
+
+msgid "Send me the unsubscribe button"
+msgstr "Στείλτε μου το κουμπί διαγραφής"
+
+msgid "Sender Name"
+msgstr "Όνομα αποστολέα"
+
+msgid "Sender email"
+msgstr "Email αποστολέα"
+
+msgid "Sender: %s"
+msgstr "Αποστολέας: %s"
+
+msgid "Sends the confirmation and the welcome email only to you, at %s. No subscriber and no coupon is created."
+msgstr "Στέλνει το email επιβεβαίωσης και το email καλωσορίσματος μόνο σε εσάς, στο %s. Δεν δημιουργείται συνδρομητής ούτε κουπόνι."
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Show again after (days)"
+msgstr "Ξανά μετά από (ημέρες)"
+
+msgid "Show newsletter checkbox at checkout"
+msgstr "Εμφάνιση checkbox newsletter στο checkout"
+
+msgid "Show the Newsletter tab in My Account"
+msgstr "Εμφάνιση καρτέλας Newsletter στον λογαριασμό"
+
+msgid "Show the form in a popup"
+msgstr "Εμφάνιση της φόρμας σε popup"
+
+msgid "Small print"
+msgstr "Ψιλά γράμματα"
+
+msgid "Source"
+msgstr "Πηγή"
+
+msgid "Spam complaint"
+msgstr "Αναφορά ανεπιθύμητου"
+
+msgid "Status"
+msgstr "Κατάσταση"
+
+msgid "Store IP Address"
+msgstr "Αποθήκευση Διεύθυνσης IP"
+
+msgid "Submit button text"
+msgstr "Κείμενο κουμπιού υποβολής"
+
+msgid "Subscribe"
+msgstr "Εγγραφή"
+
+msgid "Subscribe Again"
+msgstr "Εγγραφή Ξανά"
+
+msgid "Subscribe to Newsletter"
+msgstr "Εγγραφή στο Newsletter"
+
+msgid "Subscribe to our newsletter for updates and exclusive offers"
+msgstr "Εγγραφείτε στο newsletter μας για ενημερώσεις και αποκλειστικές προσφορές"
+
+msgid "Subscribe to receive updates, exclusive offers, and more."
+msgstr "Εγγραφείτε για ενημερώσεις, αποκλειστικές προσφορές και πολλά ακόμη."
+
+msgid "Subscribed"
+msgstr "Εγγραφή"
+
+msgid "Subscribed via My Account page"
+msgstr "Εγγραφή μέσω Ο Λογαριασμός μου"
+
+msgid "Subtitle"
+msgstr "Υπότιτλος"
+
+msgid "Technical events (limits, failed emails, unsubscribe links) are deleted automatically after %d days."
+msgstr "Τα τεχνικά συμβάντα (όρια, αποτυχίες email, σύνδεσμοι διαγραφής) σβήνονται αυτόματα μετά από %d ημέρες."
+
+msgid "Technical events are not deleted automatically."
+msgstr "Τα τεχνικά συμβάντα δεν σβήνονται αυτόματα."
+
+msgid "Terms agree content"
+msgstr "Κείμενο αποδοχής όρων"
+
+msgid "Test emails sent to %s."
+msgstr "Τα δοκιμαστικά email στάλθηκαν στο %s."
+
+msgid "Text"
+msgstr "Κείμενο"
+
+msgid "Text or HTML. Without an <html> tag it goes into the standard layout. A button can have its own text: {shop_button:See our gifts}. The part between [coupon] and [/coupon] appears only when the person gets a coupon, and between [no_coupon] and [/no_coupon] only when not; both work in the subject too."
+msgstr "Κείμενο ή HTML. Χωρίς ετικέτα <html> μπαίνει στο έτοιμο πλαίσιο. Το κουμπί μπορεί να έχει δικό του κείμενο: {shop_button:Δείτε τα δώρα μας}. Ό,τι είναι ανάμεσα σε [coupon] και [/coupon] φαίνεται μόνο όταν ο παραλήπτης παίρνει κουπόνι, και ανάμεσα σε [no_coupon] και [/no_coupon] μόνο όταν δεν παίρνει. Ισχύει και στο θέμα."
+
+msgid "Thank you for subscribing to {site_name}!"
+msgstr "Ευχαριστούμε που εγγραφήκατε στο {site_name}!"
+
+msgid "The box is never ticked in advance."
+msgstr "Το πεδίο δεν είναι ποτέ προεπιλεγμένο."
+
+#, php-format
+msgid "The code %s is valid only for the first order."
+msgstr "Ο κωδικός %s ισχύει μόνο για την πρώτη παραγγελία."
+
+msgid "The confirmation email was not changed: the confirmation button is missing."
+msgstr "Το email επιβεβαίωσης δεν άλλαξε: λείπει το κουμπί επιβεβαίωσης."
+
+msgid "The consent text has a link to the privacy policy"
+msgstr "Το κείμενο συγκατάθεσης έχει σύνδεσμο στην Πολιτική Απορρήτου"
+
+msgid "The email was not sent"
+msgstr "Το email δεν στάλθηκε"
+
+msgid "The popup is on (optional)"
+msgstr "Το popup είναι ενεργό (προαιρετικό)"
+
+msgid "The same with white text, for a dark background"
+msgstr "Η ίδια με λευκά γράμματα, για σκούρο φόντο"
+
+msgid "The site is behind"
+msgstr "Το site βρίσκεται πίσω από"
+
+msgid "This confirmation link is invalid or has expired. Please subscribe again."
+msgstr "Αυτός ο σύνδεσμος επιβεβαίωσης δεν είναι έγκυρος ή έχει λήξει. Παρακαλώ εγγραφείτε ξανά."
+
+msgid "This unsubscribe link is not valid."
+msgstr "Αυτός ο σύνδεσμος απεγγραφής δεν είναι έγκυρος."
+
+msgid "Title"
+msgstr "Τίτλος"
+
+msgid "Too many requests. Please try again in one hour."
+msgstr "Πάρα πολλά αιτήματα. Δοκιμάστε ξανά σε μία ώρα."
+
+msgid "Unauthorized"
+msgstr "Μη εξουσιοδοτημένο"
+
+msgid "Undeliverable"
+msgstr "Μη παραδοτέο"
+
+msgid "Unsubscribe"
+msgstr "Απεγγραφή"
+
+msgid "Unsubscribe Email Subject"
+msgstr "Θέμα Email Απεγγραφής"
+
+msgid "Unsubscribe Email Template"
+msgstr "Πρότυπο Email Απεγγραφής"
+
+msgid "Unsubscribe from the newsletter"
+msgstr "Διαγραφή από το newsletter"
+
+msgid "Unsubscribe here"
+msgstr "Διαγραφή εδώ"
+
+msgid "Unsubscribe link sent"
+msgstr "Στάλθηκε σύνδεσμος διαγραφής"
+
+msgid "Unsubscribed"
+msgstr "Απεγγραμμένοι"
+
+msgid "Use an address of this site, or the messages may go to spam. Empty: the WooCommerce sender."
+msgstr "Βάλτε διεύθυνση αυτού του site, αλλιώς τα μηνύματα μπορεί να πάνε στα ανεπιθύμητα. Κενό: ο αποστολέας του WooCommerce."
+
+msgid "Valid for (days)"
+msgstr "Διάρκεια (ημέρες)"
+
+#, php-format
+msgid "Valid until %s"
+msgstr "Ισχύει έως %s"
+
+msgid "View Subscribers"
+msgstr "Διαχείριση Συνδρομητών"
+
+msgid "Visit the shop"
+msgstr "Δείτε το κατάστημα"
+
+msgid "Visitor blocked: too many requests"
+msgstr "Μπλοκαρίστηκε: πάρα πολλά αιτήματα"
+
+msgid "We sent you a confirmation email. Please click the link to activate your subscription."
+msgstr "Σας στείλαμε email επιβεβαίωσης. Πατήστε τον σύνδεσμο για να ενεργοποιήσετε την εγγραφή σας."
+
+msgid "Welcome email content (HTML)"
+msgstr "Περιεχόμενο email καλωσορίσματος (HTML)"
+
+msgid "Welcome to our newsletter!"
+msgstr "Καλώς ήρθατε στο newsletter μας!"
+
+msgid "Where the answers of customers go. Empty: the sender."
+msgstr "Εκεί πηγαίνουν οι απαντήσεις των πελατών. Κενό: στον αποστολέα."
+
+msgid "You are already subscribed."
+msgstr "Είστε ήδη εγγεγραμμένοι."
+
+msgid "You are not subscribed"
+msgstr "Δεν είστε εγγεγραμμένοι"
+
+msgid "You are subscribed"
+msgstr "Είστε εγγεγραμμένοι"
+
+msgid "You do not want our emails any more?"
+msgstr "Δεν θέλετε άλλα email από εμάς;"
+
+msgid "You have been subscribed successfully!"
+msgstr "Γραφτήκατε με επιτυχία!"
+
+msgid "You have been successfully unsubscribed from our newsletter."
+msgstr "Απεγγραφήκατε επιτυχώς από το newsletter μας."
+
+msgid "You have been unsubscribed"
+msgstr "Απεγγραφήκατε"
+
+msgid "You have been unsubscribed successfully."
+msgstr "Απεγγραφήκατε επιτυχώς."
+
+msgid "You have previously unsubscribed. Click below to subscribe again."
+msgstr "Είχατε απεγγραφεί. Πατήστε παρακάτω για να εγγραφείτε ξανά."
+
+msgid "You will no longer receive emails from {site_name}. We are sorry to see you go!"
+msgstr "Δεν θα λαμβάνετε πλέον emails από {site_name}. Λυπούμαστε που φεύγετε!"
+
+msgid "You will receive our newsletter with updates and offers."
+msgstr "Θα λαμβάνετε το newsletter μας με ενημερώσεις και προσφορές."
+
+msgid "Your personal discount code"
+msgstr "Ο προσωπικός κωδικός έκπτωσης"
+
+msgid "Your subscription has been confirmed! Thank you for subscribing."
+msgstr "Η εγγραφή σας επιβεβαιώθηκε! Ευχαριστούμε για την εγγραφή σας."
